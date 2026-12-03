@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Requirements</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Registration Form</h1>
+    <div id="errorMessages" class="error-messages"></div>
+
+    <form id="registrationForm" action="#" method="POST">
+        <div class="form-group">
+            <label for="firstName" class="mandatory-label">First Name *:</label>
+            <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Enter your last name">
+        </div>
+
+        <div class="form-group">
+            <label for="userPassword">Password *:</label>
+            <input type="password" id="userPassword" name="userPassword" placeholder="Create a password" required>
+            <small class="password-hint">Must be 6+ chars, include a number and special character.</small>
+        </div>
+
+        <div class="form-group radio-group">
+            <label>Preferred Contact Method:</label>
+            <div>
+                <input type="radio" id="contactEmail" name="contactMethod" value="email" checked>
+                <label for="contactEmail">Email</label>
+            </div>
+            <div>
+                <input type="radio" id="contactPhone" name="contactMethod" value="phone">
+                <label for="contactPhone">Phone</label>
+            </div>
+            <div>
+                <input type="radio" id="Text" name="contactMethod" value="text">
+                <label for="Text">Text</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="country">Country *:</label>
+            <select id="country" name="country" required>
+                <option value="" disabled selected>Select a country</option>
+                <option value="pl">Poland</option>
+                <option value="uk">United Kingdom</option>
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" name="comments" rows="4" placeholder="Tell us more about yourself"></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+            <div>
+                <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
+                <label for="newsletter">Subscribe to our weekly newsletter</label>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+</div>
+
+<div class="form-container result-container" id="resultContainer">
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
